@@ -1,0 +1,48 @@
+﻿Original Relative Path,File Name,Make,Model,Year,Confidence,Duplicate?,Destination Relative Path,Notes
+Audi_A4_2021.svg,Audi_A4_2021.svg,Audi,A4,2021,high,No,Audi/A4/Audi_A4_2021.svg,Matched canonical make and known model
+Audi_Q7_2023.pdf,Audi_Q7_2023.pdf,Audi,Q7,2023,high,No,Audi/Q7/Audi_Q7_2023.pdf,Matched canonical make and known model
+batch2/Ford_F-150_2023.svg,Ford_F-150_2023.svg,Ford,F-150,2023,high,No,Ford/F-150/Ford_F-150_2023.svg,Matched canonical make and known model
+batch2/Toyota_Camry_2024.svg,Toyota_Camry_2024.svg,Toyota,Camry,2024,high,No,Toyota/Camry/Toyota_Camry_2024.svg,Matched canonical make and known model
+Beemer_X5_2021.svg,Beemer_X5_2021.svg,BMW,X5,2021,high,No,BMW/X5/Beemer_X5_2021.svg,Matched canonical make and known model
+bimmer-3-series-2022.dxf,bimmer-3-series-2022.dxf,BMW,3 Series,2022,high,No,BMW/3 Series/bimmer-3-series-2022.dxf,Matched canonical make and known model
+BMW_M3_2023.dxf,BMW_M3_2023.dxf,BMW,M3,2023,high,No,BMW/M3/BMW_M3_2023.dxf,Matched canonical make and known model
+chevy-silverado-1500-2021.pdf,chevy-silverado-1500-2021.pdf,Chevrolet,Silverado 1500,2021,high,No,Chevrolet/Silverado 1500/chevy-silverado-1500-2021.pdf,Matched canonical make and known model
+Chevy_Camaro_2022 (1).svg,Chevy_Camaro_2022 (1).svg,Chevrolet,Camaro,2022,high,No,Chevrolet/Camaro/Chevy_Camaro_2022 (1).svg,Matched canonical make and known model
+Chevy_Camaro_2022.svg,Chevy_Camaro_2022.svg,Chevrolet,Camaro,2022,high,No,Chevrolet/Camaro/Chevy_Camaro_2022.svg,Matched canonical make and known model
+chevy_equinox_2020.svg,chevy_equinox_2020.svg,Chevrolet,Equinox,2020,high,No,Chevrolet/Equinox/chevy_equinox_2020.svg,Matched canonical make and known model
+Chevy_Tahoe_2023.dxf,Chevy_Tahoe_2023.dxf,Chevrolet,Tahoe,2023,high,No,Chevrolet/Tahoe/Chevy_Tahoe_2023.dxf,Matched canonical make and known model
+color_chart.pdf,color_chart.pdf,General,-,-,low,No,General/color_chart.pdf,No recognized vehicle make in filename
+company_logo.png,company_logo.png,General,-,-,low,No,General/company_logo.png,No recognized vehicle make in filename
+ford_bronco_2024.svg,ford_bronco_2024.svg,Ford,Bronco,2024,high,No,Ford/Bronco/ford_bronco_2024.svg,Matched canonical make and known model
+Ford_Explorer_2022.dxf,Ford_Explorer_2022.dxf,Ford,Explorer,2022,high,No,Ford/Explorer/Ford_Explorer_2022.dxf,Matched canonical make and known model
+Ford_F-150_2023.svg,Ford_F-150_2023.svg,Ford,F-150,2023,high,Yes,Ford/F-150/Ford_F-150_2023__dup1.svg,Matched canonical make and known model
+Ford_Mustang_GT_2021.ai,Ford_Mustang_GT_2021.ai,Ford,Mustang GT,2021,high,No,Ford/Mustang GT/Ford_Mustang_GT_2021.ai,Matched canonical make and known model
+Ford_UnknownPrototype_2025.svg,Ford_UnknownPrototype_2025.svg,Ford,Unknownprototype,2025,medium,No,Ford/Unknownprototype/Ford_UnknownPrototype_2025.svg,Unlisted model name inferred from filename; verify manually
+honda_accord_2022.svg,honda_accord_2022.svg,Honda,Accord,2022,high,No,Honda/Accord/honda_accord_2022.svg,Matched canonical make and known model
+Honda_Civic_2020.svg,Honda_Civic_2020.svg,Honda,Civic,2020,high,No,Honda/Civic/Honda_Civic_2020.svg,Matched canonical make and known model
+Honda_CR-V_2023.pdf,Honda_CR-V_2023.pdf,Honda,CR-V,2023,high,No,Honda/CR-V/Honda_CR-V_2023.pdf,Matched canonical make and known model
+Hyundai_Santa_Fe_2022.svg,Hyundai_Santa_Fe_2022.svg,Hyundai,Santa Fe,2022,high,No,Hyundai/Santa Fe/Hyundai_Santa_Fe_2022.svg,Matched canonical make and known model
+Hyundai_Tucson_2023.pdf,Hyundai_Tucson_2023.pdf,Hyundai,Tucson,2023,high,No,Hyundai/Tucson/Hyundai_Tucson_2023.pdf,Matched canonical make and known model
+Jeep_Grand_Cherokee_2022.dxf,Jeep_Grand_Cherokee_2022.dxf,Jeep,Grand Cherokee,2022,high,No,Jeep/Grand Cherokee/Jeep_Grand_Cherokee_2022.dxf,Matched canonical make and known model
+Jeep_Wrangler_2023.svg,Jeep_Wrangler_2023.svg,Jeep,Wrangler,2023,high,No,Jeep/Wrangler/Jeep_Wrangler_2023.svg,Matched canonical make and known model
+Kia_Sportage_2022.svg,Kia_Sportage_2022.svg,Kia,Sportage,2022,high,No,Kia/Sportage/Kia_Sportage_2022.svg,Matched canonical make and known model
+Kia_Telluride_2024.dxf,Kia_Telluride_2024.dxf,Kia,Telluride,2024,high,No,Kia/Telluride/Kia_Telluride_2024.dxf,Matched canonical make and known model
+MB_Sprinter_2024.svg,MB_Sprinter_2024.svg,Mercedes-Benz,Sprinter,2024,high,No,Mercedes-Benz/Sprinter/MB_Sprinter_2024.svg,Matched canonical make and known model
+Merc_E350_2019.ai,Merc_E350_2019.ai,Mercedes-Benz,E350,2019,high,No,Mercedes-Benz/E350/Merc_E350_2019.ai,Matched canonical make and known model
+Mercedes-Benz_C300_2022.pdf,Mercedes-Benz_C300_2022.pdf,Mercedes-Benz,C300,2022,high,No,Mercedes-Benz/C300/Mercedes-Benz_C300_2022.pdf,Matched canonical make and known model
+Mercedes_GLE_2023.svg,Mercedes_GLE_2023.svg,Mercedes-Benz,GLE,2023,high,No,Mercedes-Benz/GLE/Mercedes_GLE_2023.svg,Matched canonical make and known model
+mystery_cut_file_99.dxf,mystery_cut_file_99.dxf,General,-,-,low,No,General/mystery_cut_file_99.dxf,No recognized vehicle make in filename
+Nissan_Altima_2020.svg,Nissan_Altima_2020.svg,Nissan,Altima,2020,high,No,Nissan/Altima/Nissan_Altima_2020.svg,Matched canonical make and known model
+Nissan_Rogue_2023.pdf,Nissan_Rogue_2023.pdf,Nissan,Rogue,2023,high,No,Nissan/Rogue/Nissan_Rogue_2023.pdf,Matched canonical make and known model
+order_notes.txt,order_notes.txt,General,-,-,low,No,General/order_notes.txt,No recognized vehicle make in filename
+Tesla_Model_3_2024.svg,Tesla_Model_3_2024.svg,Tesla,Model 3,2024,high,No,Tesla/Model 3/Tesla_Model_3_2024.svg,Matched canonical make and known model
+Tesla_Model_Y_2023.pdf,Tesla_Model_Y_2023.pdf,Tesla,Model Y,2023,high,No,Tesla/Model Y/Tesla_Model_Y_2023.pdf,Matched canonical make and known model
+toyota-corolla-2021.ai,toyota-corolla-2021.ai,Toyota,Corolla,2021,high,No,Toyota/Corolla/toyota-corolla-2021.ai,Matched canonical make and known model
+Toyota_Camry_2024.svg,Toyota_Camry_2024.svg,Toyota,Camry,2024,high,Yes,Toyota/Camry/Toyota_Camry_2024__dup1.svg,Matched canonical make and known model
+Toyota_Camry_2024_copy.svg,Toyota_Camry_2024_copy.svg,Toyota,Camry,2024,high,No,Toyota/Camry/Toyota_Camry_2024_copy.svg,Matched canonical make and known model
+Toyota_Land_Cruiser_2022.pdf,Toyota_Land_Cruiser_2022.pdf,Toyota,Land Cruiser,2022,high,No,Toyota/Land Cruiser/Toyota_Land_Cruiser_2022.pdf,Matched canonical make and known model
+Toyota_RAV4_2023.svg,Toyota_RAV4_2023.svg,Toyota,RAV4,2023,high,No,Toyota/RAV4/Toyota_RAV4_2023.svg,Matched canonical make and known model
+universal_banner_template.svg,universal_banner_template.svg,General,-,-,low,No,General/universal_banner_template.svg,No recognized vehicle make in filename
+vw-tiguan-2022.pdf,vw-tiguan-2022.pdf,Volkswagen,Tiguan,2022,high,No,Volkswagen/Tiguan/vw-tiguan-2022.pdf,Matched canonical make and known model
+VW_Golf_GTI_2023.dxf,VW_Golf_GTI_2023.dxf,Volkswagen,Golf GTI,2023,high,No,Volkswagen/Golf GTI/VW_Golf_GTI_2023.dxf,Matched canonical make and known model
+vw_passat_2020.svg,vw_passat_2020.svg,Volkswagen,Passat,2020,high,No,Volkswagen/Passat/vw_passat_2020.svg,Matched canonical make and known model
