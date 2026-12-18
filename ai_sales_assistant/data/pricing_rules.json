@@ -1,0 +1,47 @@
+{
+  "currency": "USD",
+  "cities": {
+    "London": 1.15,
+    "Manchester": 1.0,
+    "Leeds": 1.0,
+    "Bristol": 1.05
+  },
+  "services": {
+    "standard_clean": {
+      "label": "Standard Home Clean",
+      "base_price": 75.0,
+      "per_room": 20.0,
+      "max_rooms": 8
+    },
+    "deep_clean": {
+      "label": "Deep Clean",
+      "base_price": 120.0,
+      "per_room": 30.0,
+      "max_rooms": 8
+    },
+    "end_of_tenancy": {
+      "label": "End of Tenancy Clean",
+      "base_price": 165.0,
+      "per_room": 35.0,
+      "max_rooms": 8
+    }
+  },
+  "addons": {
+    "oven_clean": {
+      "label": "Oven Deep Clean",
+      "price": 35.0
+    },
+    "fridge_clean": {
+      "label": "Fridge Interior Clean",
+      "price": 25.0
+    },
+    "window_interior": {
+      "label": "Interior Windows",
+      "price": 30.0
+    },
+    "carpet_steam": {
+      "label": "Carpet Steam Treatment",
+      "price": 45.0
+    }
+  }
+}

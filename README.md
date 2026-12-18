@@ -1,31 +1,39 @@
-# Python Automation & Data Processing Projects
+# Python Automation, AI Workflows & Data Processing Projects
 
-Two modular Python projects for automated file organization, web data extraction, and structured Excel/CSV/JSONL reporting.
+Four modular Python projects covering FastAPI web dashboards, deterministic AI pricing guardrails, PDF invoice extraction, web scraping, and automated Excel/CSV/JSON reporting.
 
 ## Projects
 
 ### 1. Automated File Organizer & Excel Audit Report (`file_organizer/`)
-Automatically sorts large collections of files (such as vehicle templates or media assets) into structured `Make/Model` directories, normalizes brand aliases (`Chevy` -> `Chevrolet`, `VW` -> `Volkswagen`, `MB`/`Merc` -> `Mercedes-Benz`), preserves all duplicates without overwriting, isolates non-vehicle items into `General/`, and produces a styled 3-sheet Excel audit workbook (`Summary`, `All Files`, `Needs Review`) plus a matching CSV report.
+Sorts large collections of mixed files into structured `Make/Model` directories, normalizes brand aliases (`Chevy` -> `Chevrolet`, `VW` -> `Volkswagen`, `MB`/`Merc` -> `Mercedes-Benz`), preserves duplicates without overwriting, isolates non-vehicle assets into `General/`, and generates a styled 3-sheet Excel audit workbook (`Summary`, `All Files`, `Needs Review`) plus CSV.
 
-- **Key stack:** Python 3.14, `pathlib`, `re`, `shutil`, `openpyxl`, `csv`, `pytest`
-- **Run sample generator & organizer:**
-  ```powershell
-  .venv\Scripts\python.exe -m file_organizer.generate_sample_files
-  .venv\Scripts\python.exe -m file_organizer.organizer --clean-output
-  ```
+```powershell
+.venv\Scripts\python.exe -m file_organizer.generate_sample_files
+.venv\Scripts\python.exe -m file_organizer.organizer --clean-output
+```
 
 ### 2. Public Web Catalog Scraper & Data Cleaner (`catalog_scraper/`)
-Extracts paginated product catalog listings (supporting both offline HTML testing and live HTTP scraping with polite rate limiting), parses prices, ratings, and stock flags, removes duplicates, and exports clean datasets to a styled 2-sheet Excel workbook (`Summary`, `Products`), CSV, and JSONL.
+Extracts paginated catalog listings (offline HTML test mode + polite live HTTP scraping), parses pricing/ratings/stock availability, removes duplicates, and exports to Excel (`Summary`, `Products`), CSV, and JSONL.
 
-- **Key stack:** Python 3.14, `requests`, `beautifulsoup4`, `openpyxl`, `json`, `csv`, `pytest`
-- **Run offline demo:**
-  ```powershell
-  .venv\Scripts\python.exe -m catalog_scraper.scraper --offline
-  ```
-- **Run live demo (against `books.toscrape.com`):**
-  ```powershell
-  .venv\Scripts\python.exe -m catalog_scraper.scraper --live --url https://books.toscrape.com/ --max-pages 2
-  ```
+```powershell
+.venv\Scripts\python.exe -m catalog_scraper.scraper --offline
+```
+
+### 3. AI Sales Assistant & Deterministic Pricing Dashboard (`ai_sales_assistant/`)
+FastAPI + SQLite sales automation workflow featuring a deterministic JSON rule-book pricing engine (zero-hallucination quotes with automatic manager escalation for custom jobs), structured intent routing, human-in-the-loop approval UI, idempotent email dispatch locks, and JSON event logging.
+
+```powershell
+.venv\Scripts\uvicorn.exe ai_sales_assistant.app:app --reload
+```
+
+### 4. PDF Invoice Extractor, Math Validator & Ledger API (`invoice_pdf_extractor/`)
+Automated document processing pipeline using `pypdf`, FastAPI, and `openpyxl` to parse multi-vendor PDF invoices, validate `Subtotal + Tax = Total` arithmetic, detect duplicate invoice numbers, export 3-sheet Excel ledgers (`Summary KPIs`, `All Invoices`, `Anomalies & Duplicates`), and serve an interactive upload/analytics dashboard.
+
+```powershell
+.venv\Scripts\python.exe -m invoice_pdf_extractor.generate_sample_invoices
+.venv\Scripts\python.exe -m invoice_pdf_extractor.extractor
+.venv\Scripts\uvicorn.exe invoice_pdf_extractor.app:app --reload
+```
 
 ## Setup & Tests
 

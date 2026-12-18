@@ -1,0 +1,9 @@
+﻿File Name,Invoice #,Vendor,Issue Date,Due Date,Currency,Subtotal,Tax,Total,Expected Total,Status,Notes
+inv_101_nordic_cloud.pdf,INV-2026-101,Nordic Cloud Hosting AS,2026-12-01,2026-12-15,USD,480.00,72.00,552.00,552.00,VERIFIED,Arithmetic verified
+inv_102_apex_logistics.pdf,INV-2026-102,Apex Freight & Logistics Ltd,2026-12-03,2026-12-17,USD,1250.00,187.50,1437.50,1437.50,VERIFIED,Arithmetic verified
+inv_103_brightline_design.pdf,INV-2026-103,Brightline Creative Studio,2026-12-05,2026-12-19,USD,640.00,64.00,704.00,704.00,VERIFIED,Arithmetic verified
+inv_104_harbor_supplies.pdf,INV-2026-104,Harbor Office Supplies Inc,2026-12-07,2026-12-21,USD,310.00,31.00,341.00,341.00,VERIFIED,Arithmetic verified
+inv_104_harbor_supplies_reissue.pdf,INV-2026-104,Harbor Office Supplies Inc,2026-12-07,2026-12-21,USD,310.00,31.00,341.00,341.00,DUPLICATE,Duplicate of inv_104_harbor_supplies.pdf
+inv_105_vertex_security.pdf,INV-2026-105,Vertex Cyber Audit Group,2026-12-09,2026-12-23,USD,950.00,142.50,1092.50,1092.50,VERIFIED,Arithmetic verified
+inv_106_metro_utilities.pdf,INV-2026-106,Metro Fiber & Telecom,2026-12-10,2026-12-24,USD,200.00,25.00,245.00,225.00,MATH_MISMATCH,"Expected 225.00 (subtotal + tax), PDF shows 245.00"
+inv_107_clearview_analytics.pdf,INV-2026-107,ClearView Data Systems,2026-12-12,2026-12-26,USD,720.00,108.00,828.00,828.00,VERIFIED,Arithmetic verified

@@ -1,0 +1,90 @@
+[
+  {
+    "lead_id": "LD-1001",
+    "customer_name": "Hannah Bennett",
+    "email": "hannah.bennett@example.com",
+    "city": "London",
+    "service_type": "deep_clean",
+    "rooms": 3,
+    "addons": ["oven_clean"],
+    "last_contacted_days_ago": 4,
+    "message": "Hi, could we get a quote for a 3-room deep clean in London next Tuesday plus oven cleaning?"
+  },
+  {
+    "lead_id": "LD-1002",
+    "customer_name": "Oliver Grant",
+    "email": "oliver.grant@example.com",
+    "city": "Manchester",
+    "service_type": "end_of_tenancy",
+    "rooms": 2,
+    "addons": ["fridge_clean", "window_interior"],
+    "last_contacted_days_ago": 2,
+    "message": "We are moving out of our 2-room flat in Manchester on Friday and need to book end of tenancy with fridge and windows."
+  },
+  {
+    "lead_id": "LD-1003",
+    "customer_name": "Sophie Patel",
+    "email": "sophie.patel@example.com",
+    "city": "Leeds",
+    "service_type": "standard_clean",
+    "rooms": 4,
+    "addons": [],
+    "last_contacted_days_ago": 7,
+    "message": "Just checking pricing for a standard weekly clean for a 4-room house in Leeds."
+  },
+  {
+    "lead_id": "LD-1004",
+    "customer_name": "Marcus Reynolds",
+    "email": "marcus.reynolds@example.com",
+    "city": "Bristol",
+    "service_type": "deep_clean",
+    "rooms": 2,
+    "addons": ["carpet_steam"],
+    "last_contacted_days_ago": 5,
+    "message": "Following up on my earlier request — are Friday slots available in Bristol for a 2-room deep clean with carpet steam?"
+  },
+  {
+    "lead_id": "LD-1005",
+    "customer_name": "Claire Dawson",
+    "email": "claire.dawson@example.com",
+    "city": "London",
+    "service_type": "standard_clean",
+    "rooms": 2,
+    "addons": [],
+    "last_contacted_days_ago": 1,
+    "message": "Yesterday's cleaner missed the hallway baseboards in London. Can a manager review this issue?"
+  },
+  {
+    "lead_id": "LD-1006",
+    "customer_name": "Daniel Foster",
+    "email": "daniel.foster@example.com",
+    "city": "Birmingham",
+    "service_type": "post_construction_warehouse",
+    "rooms": 12,
+    "addons": [],
+    "last_contacted_days_ago": 0,
+    "message": "Need a custom quote for a 12-room post-construction commercial warehouse clean in Birmingham."
+  },
+  {
+    "lead_id": "LD-1007",
+    "customer_name": "Emma Lindqvist",
+    "email": "emma.lindqvist@example.com",
+    "city": "Manchester",
+    "service_type": "standard_clean",
+    "rooms": 3,
+    "addons": ["oven_clean", "window_interior"],
+    "last_contacted_days_ago": 6,
+    "message": "Interested in booking a 3-room standard clean in Manchester with oven and interior windows."
+  },
+  {
+    "lead_id": "LD-1008",
+    "customer_name": "Liam Gallagher",
+    "email": "liam.g@example.com",
+    "city": "Leeds",
+    "service_type": "end_of_tenancy",
+    "rooms": 3,
+    "addons": ["carpet_steam"],
+    "last_contacted_days_ago": 3,
+    "message": "How much would end of tenancy cleaning cost for 3 rooms in Leeds with carpet steam?"
+  }
+]

@@ -3,5 +3,7 @@ __pycache__/
 .pytest_cache/
 .idea/
 *.pyc
+*.db
+*.sqlite3
 file_organizer/sample_input/
 file_organizer/sample_output/
