@@ -1,6 +1,6 @@
 # Python Automation, AI Workflows & Data Processing Projects
 
-Five modular Python projects covering Telegram bots (`aiogram 3`), FastAPI web dashboards, deterministic AI pricing guardrails, PDF invoice extraction, web scraping, automated creative generation, and Excel/CSV/JSON reporting.
+Six modular Python projects covering Telegram bots (`aiogram 3`), Telegram Mini Apps, FastAPI web dashboards, deterministic AI pricing guardrails, PDF invoice extraction, web scraping, automated creative generation, and Excel/CSV/JSON reporting.
 
 ## Projects
 
@@ -40,6 +40,14 @@ Full-featured Telegram bot built with `aiogram 3`, SQLite, and `Pillow` for acce
 
 ```powershell
 .venv\Scripts\python.exe creomedia_bot\bot.py
+```
+
+### 6. NorskLearn — Telegram Mini App for Learning Norwegian (`norsk_mini_app/`)
+Full-stack Telegram Mini App built with FastAPI, SQLite, `aiogram 3`, and `APScheduler` supporting **UA / RU / EN** interfaces across CEFR levels **A1–C1**. Features **377 curated Bokmål words** with IPA and automatic `en/ei/et`/`å` display, **113 verbs**, **100 reading texts** with tap-to-translate quizzes (75% unlock threshold), **53 grammar lessons**, **55 graded practice packs** (550 questions), interactive trainers (V2 word order, noun builder, dictation, cloze, branching dialogs, gender trainer, 60s sprint, SRS flashcards), cached neural Norwegian TTS (`/api/tts`), PBKDF2 + optional Google Sign-In auth, and daily `Europe/Oslo` streak reminders via Telegram bot.
+
+```powershell
+.venv\Scripts\uvicorn.exe norsk_mini_app.app:app --reload
+.venv\Scripts\python.exe norsk_mini_app\bot.py
 ```
 
 ## Setup & Tests

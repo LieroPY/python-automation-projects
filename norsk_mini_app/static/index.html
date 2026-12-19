@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>NorskLearn — Norwegian Mini App</title>
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <script src="https://accounts.google.com/gsi/client" async defer></script>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+<div class="app">
+  <header>
+    <div class="brand">
+      <button class="icon-btn" id="backHomeBtn" style="display:none;padding:7px 12px;">← Назад</button>
+      <div class="logo" id="brandLogo">NO</div>
+      <div>
+        <h1>NorskLearn</h1>
+        <p id="subtitle">Telegram Mini App · Bokmål A1–C1</p>
+      </div>
+    </div>
+    <div class="top-controls">
+      <div style="position:relative;">
+        <button class="icon-btn" id="levelDropdownBtn">A1 ▾</button>
+        <div class="dropdown-menu" id="levelDropdownMenu"></div>
+      </div>
+      <div style="position:relative;">
+        <button class="icon-btn" id="globeBtn" title="Language">🌐 <span id="globeLangLbl">RU</span></button>
+        <div class="dropdown-menu" id="langDropdownMenu">
+          <button class="dd-item" data-dd-lang="uk"><span style="display:flex;align-items:center;gap:8px;"><svg class="flag-svg" viewBox="0 0 3 2"><rect width="3" height="1" fill="#005BBB"/><rect y="1" width="3" height="1" fill="#FFD500"/></svg>Українська</span></button>
+          <button class="dd-item" data-dd-lang="ru"><span style="display:flex;align-items:center;gap:8px;"><svg class="flag-svg" viewBox="0 0 3 2"><rect width="3" height="0.67" fill="#fff"/><rect y="0.67" width="3" height="0.67" fill="#0039A6"/><rect y="1.33" width="3" height="0.67" fill="#D52B1E"/></svg>Русский</span></button>
+          <button class="dd-item" data-dd-lang="en"><span style="display:flex;align-items:center;gap:8px;"><svg class="flag-svg" viewBox="0 0 60 30"><clipPath id="s"><path d="M0,0 v30 h60 v-30 z"/></clipPath><g clip-path="url(#s)"><path d="M0,0 v30 h60 v-30 z" fill="#012169"/><path d="M0,0 L60,30 M60,0 L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 L60,30 M60,0 L0,30" stroke="#C8102E" stroke-width="3"/><path d="M30,0 v30 M0,15 h60" stroke="#fff" stroke-width="10"/><path d="M30,0 v30 M0,15 h60" stroke="#C8102E" stroke-width="6"/></g></svg>English</span></button>
+        </div>
+      </div>
+      <button class="icon-btn" id="themeBtn" title="Theme">🌙</button>
+      <button class="icon-btn" id="authBtn">👤</button>
+    </div>
+  </header>
+
+  <div id="progressBar"></div>
+  <main id="content"></main>
+</div>
+
+<div class="lang-modal" id="authModal">
+  <div class="lang-modal-card" style="text-align:left;">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
+      <h2 id="authTitle" style="margin:0;font-size:20px;">Регистрация</h2>
+      <button class="btn ghost" id="authCloseBtn" style="padding:6px 10px;">✕</button>
+    </div>
+    <p id="authSub" style="margin-bottom:14px;">Сохраняйте прогресс, избранные слова и открытые уровни A1–C1.</p>
+    <div class="auth-tabs">
+      <button class="lvl-btn active" id="authTabReg">Регистрация</button>
+      <button class="lvl-btn" id="authTabLogin">Вход</button>
+    </div>
+    <input class="auth-field" id="authName" placeholder="Ваше имя" />
+    <input class="auth-field" id="authEmail" type="email" placeholder="Email" />
+    <input class="auth-field" id="authPassword" type="password" placeholder="Пароль (мин. 6 символов)" />
+    <div class="auth-err" id="authError"></div>
+    <button class="btn primary" style="width:100%;" id="authSubmitBtn">Создать аккаунт</button>
+    <div id="googleAuthWrap" style="margin-top:12px;">
+      <div style="text-align:center;font-size:11.5px;color:#64748b;margin-bottom:8px;">— или —</div>
+      <div id="googleBtnContainer" style="display:flex;justify-content:center;"></div>
+      <button class="btn" id="googleFallbackBtn" style="width:100%;display:flex;align-items:center;justify-content:center;gap:8px;">
+        <svg width="18" height="18" viewBox="0 0 24 24"><path fill="#EA4335" d="M12 10.2v3.9h5.5c-.2 1.3-1.5 3.8-5.5 3.8-3.3 0-6-2.7-6-6s2.7-6 6-6c1.9 0 3.1.8 3.8 1.5l2.6-2.5C16.7 3.3 14.6 2.4 12 2.4 6.7 2.4 2.4 6.7 2.4 12S6.7 21.6 12 21.6c6.9 0 9.6-4.8 9.6-7.3 0-.5-.1-.9-.1-1.3H12z"/></svg>
+        Войти через Google
+      </button>
+    </div>
+    <div id="authUserPanel" style="display:none;margin-top:12px;">
+      <div class="card-sub" id="authUserInfo" style="margin-bottom:10px;color:#e2e8f0;"></div>
+      <div style="display:grid;gap:8px;margin-bottom:12px;">
+        <div style="display:flex;justify-content:space-between;align-items:center;font-size:12.5px;color:#cbd5e1;">
+          <span>🎯 Цель / день</span>
+          <select class="dir-select" id="dailyGoalSel" style="padding:5px 8px;">
+            <option value="5">5 min</option><option value="10">10 min</option><option value="15">15 min</option>
+          </select>
+        </div>
+        <div style="display:flex;justify-content:space-between;align-items:center;font-size:12.5px;color:#cbd5e1;">
+          <span>🔊 Скорость речи</span>
+          <select class="dir-select" id="speechRateSel" style="padding:5px 8px;">
+            <option value="0.8">0.8x</option><option value="0.93">0.93x</option><option value="1.0">1.0x</option>
+          </select>
+        </div>
+        <div style="display:flex;justify-content:space-between;align-items:center;font-size:12.5px;color:#cbd5e1;">
+          <span>🎙 Голос TTS</span>
+          <select class="dir-select" id="ttsVoiceSel" style="padding:5px 8px;">
+            <option value="pernille">Pernille (NO)</option>
+            <option value="finn">Finn (NO)</option>
+          </select>
+        </div>
+      </div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:8px;">
+        <button class="btn" id="exportLocalBtn">📥 Экспорт JSON</button>
+        <label class="btn" style="text-align:center;cursor:pointer;">📤 Импорт JSON<input type="file" id="importLocalInp" accept=".json,application/json" style="display:none;" /></label>
+      </div>
+      <button class="btn" style="width:100%;margin-bottom:8px;border-color:rgba(251,113,133,0.4);color:#fda4af;" id="resetLocalBtn">🗑 Сбросить локальный прогресс (SRS/ошибки)</button>
+      <button class="btn" style="width:100%;" id="authLogoutBtn">Выйти из аккаунта</button>
+    </div>
+  </div>
+</div>
+
+<div class="levels" id="levelsBar" style="display:none;"></div>
+
+<div class="lang-modal" id="langModal">
+  <div class="lang-modal-card">
+    <div style="display:flex;justify-content:center;align-items:center;gap:10px;margin-bottom:8px;">
+      <div class="logo" style="width:54px;height:54px;font-size:20px;">NO</div>
+      <svg class="flag-svg" style="width:36px;height:24px;" viewBox="0 0 22 16"><rect width="22" height="16" fill="#BA0C2F"/><path d="M6 0h4v16H6zM0 6h22v4H0z" fill="#fff"/><path d="M7 0h2v16H7zM0 7h22v2H0z" fill="#00205B"/></svg>
+    </div>
+    <h2>Velkommen til NorskLearn</h2>
+    <p>Оберіть мову · Выберите язык · Choose your language</p>
+    <div class="lang-choice-grid">
+      <button class="lang-choice" data-pick-lang="uk">
+        <span class="lang-choice-left">
+          <svg class="flag-svg" viewBox="0 0 3 2"><rect width="3" height="1" fill="#005BBB"/><rect y="1" width="3" height="1" fill="#FFD500"/></svg>
+          Українська
+        </span>
+        <span style="color:#94a3b8;">UA →</span>
+      </button>
+      <button class="lang-choice" data-pick-lang="ru">
+        <span class="lang-choice-left">
+          <svg class="flag-svg" viewBox="0 0 3 2"><rect width="3" height="0.67" fill="#fff"/><rect y="0.67" width="3" height="0.67" fill="#0039A6"/><rect y="1.33" width="3" height="0.67" fill="#D52B1E"/></svg>
+          Русский
+        </span>
+        <span style="color:#94a3b8;">RU →</span>
+      </button>
+      <button class="lang-choice" data-pick-lang="en">
+        <span class="lang-choice-left">
+          <svg class="flag-svg" viewBox="0 0 60 30"><clipPath id="s2"><path d="M0,0 v30 h60 v-30 z"/></clipPath><g clip-path="url(#s2)"><path d="M0,0 v30 h60 v-30 z" fill="#012169"/><path d="M0,0 L60,30 M60,0 L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 L60,30 M60,0 L0,30" stroke="#C8102E" stroke-width="3"/><path d="M30,0 v30 M0,15 h60" stroke="#fff" stroke-width="10"/><path d="M30,0 v30 M0,15 h60" stroke="#C8102E" stroke-width="6"/></g></svg>
+          English
+        </span>
+        <span style="color:#94a3b8;">EN →</span>
+      </button>
+    </div>
+  </div>
+</div>
+<div class="toast" id="toast"></div>
+
+<nav class="bottom-nav">
+  <button class="nav-btn active" data-tab="home"><span class="ico">🏠</span><span id="navHome">Главная</span></button>
+  <button class="nav-btn" data-tab="read"><span class="ico">📖</span><span id="navRead">Чтение</span></button>
+  <button class="nav-btn" data-tab="grammar"><span class="ico">📘</span><span id="navGrammar">Грамм.</span></button>
+  <button class="nav-btn" data-tab="practice"><span class="ico">✍️</span><span id="navPractice">Тесты</span></button>
+  <button class="nav-btn" data-tab="verbs"><span class="ico">⚡</span><span id="navVerbs">Глаголы</span></button>
+  <button class="nav-btn" data-tab="dict"><span class="ico">🔍</span><span id="navDict">Словарь</span></button>
+  <button class="nav-btn" data-tab="saved"><span class="ico">⭐</span><span id="navSaved">Слова</span></button>
+</nav>
+
+<div class="backdrop" id="drawerBackdrop">
+  <div class="drawer" id="wordDrawer"></div>
+</div>
+
+<script src="/static/i18n.js"></script>
+<script src="/static/app.js"></script>
+</body>
+</html>

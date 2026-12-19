@@ -9,3 +9,5 @@ __pycache__/
 file_organizer/sample_input/
 file_organizer/sample_output/
 creomedia_bot/data/
+
+norsk_mini_app/data/tts_cache/

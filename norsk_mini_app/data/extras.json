@@ -1,0 +1,713 @@
+{
+  "word_order": [
+    {
+      "id": "wo_1",
+      "hint": "Поставь глагол на 2-е место (правило V2): «Сегодня я живу в Норвегии.»",
+      "tokens": [
+        "Norge",
+        "i",
+        "jeg",
+        "bor",
+        "I dag"
+      ],
+      "answer": "I dag bor jeg i Norge",
+      "explain": "I dag занимает 1-е место, поэтому глагол bor обязан стоять 2-м (перед jeg)."
+    },
+    {
+      "id": "wo_2",
+      "hint": "Переделай в придаточное (fordi): «потому что я не говорю по-немецки»",
+      "tokens": [
+        "snakker",
+        "jeg",
+        "tysk",
+        "fordi",
+        "ikke"
+      ],
+      "answer": "fordi jeg ikke snakker tysk",
+      "explain": "В придаточном предложении после fordi отрицание ikke ПРЫГАЕТ перед глаголом snakker!"
+    },
+    {
+      "id": "wo_3",
+      "hint": "Союз derfor (поэтому) → инверсия: «Поэтому я еду на автобусе.»",
+      "tokens": [
+        "buss",
+        "Derfor",
+        "jeg",
+        "tar"
+      ],
+      "answer": "Derfor tar jeg buss",
+      "explain": "Derfor открывает главное предложение → сразу за ним идёт глагол tar, затем podlezhaschee jeg."
+    },
+    {
+      "id": "wo_4",
+      "hint": "Придаточное с at: «что он не придёт сегодня»",
+      "tokens": [
+        "i dag",
+        "ikke",
+        "han",
+        "kommer",
+        "at"
+      ],
+      "answer": "at han ikke kommer i dag",
+      "explain": "После at идёт придаточное → ikke стоит строго ПЕРЕД глаголом kommer."
+    }
+  ],
+  "noun_builder": [
+    {
+      "indef_sg": "en bil",
+      "def_sg": "bilen",
+      "indef_pl": "biler",
+      "def_pl": "bilene",
+      "tr": "машина / авто"
+    },
+    {
+      "indef_sg": "en by",
+      "def_sg": "byen",
+      "indef_pl": "byer",
+      "def_pl": "byene",
+      "tr": "город"
+    },
+    {
+      "indef_sg": "et hus",
+      "def_sg": "huset",
+      "indef_pl": "hus",
+      "def_pl": "husene",
+      "tr": "дом"
+    },
+    {
+      "indef_sg": "et språk",
+      "def_sg": "språket",
+      "indef_pl": "språk",
+      "def_pl": "språkene",
+      "tr": "язык"
+    },
+    {
+      "indef_sg": "en dag",
+      "def_sg": "dagen",
+      "indef_pl": "dager",
+      "def_pl": "dagene",
+      "tr": "день"
+    },
+    {
+      "indef_sg": "ei bok",
+      "def_sg": "boka",
+      "indef_pl": "bøker",
+      "def_pl": "bøkene",
+      "tr": "книга"
+    }
+  ],
+  "suffix_hints": [
+    {
+      "suffix": "-het, -sjon, -ing",
+      "gender": "en / ei",
+      "examples": "mulighet, situasjon, erfaring"
+    },
+    {
+      "suffix": "-eri, -ment, -um",
+      "gender": "et",
+      "examples": "bakeri, dokument, sentrum"
+    },
+    {
+      "suffix": "-skap (часто)",
+      "gender": "et / en",
+      "examples": "et ekteskap, en vennskap"
+    }
+  ],
+  "real_norwegian": {
+    "street_pairs": [
+      {
+        "book": "Jeg vet ikke.",
+        "street": "Jeg hakke peiling / Æ veit itj.",
+        "meaning": "Я без понятия / Не знаю."
+      },
+      {
+        "book": "Skal vi gå?",
+        "street": "Ska vi stikke?",
+        "meaning": "Погнали / Пойдём?"
+      },
+      {
+        "book": "Det er veldig bra.",
+        "street": "Det er sykt digg / kjempebra.",
+        "meaning": "Это очень круто / отлично."
+      },
+      {
+        "book": "Hva gjør du i dag?",
+        "street": "Hva skjer i dag?",
+        "meaning": "Какие планы на сегодня?"
+      },
+      {
+        "book": "Jeg er ikke sikker.",
+        "street": "Jeg ekke helt sikker.",
+        "meaning": "Я не совсем уверен."
+      }
+    ],
+    "dialects": [
+      {
+        "region": "Осло (østnorsk)",
+        "phrase": "Jeg vet ikke hva vi skal gjøre i dag.",
+        "note": "Ближе всего к письменному Bokmål."
+      },
+      {
+        "region": "Берген (vestnorsk)",
+        "phrase": "Eg vet ikkje ka vi skal gjøre i dag.",
+        "note": "Гортанное «r» и форма «eg / ikkje»."
+      },
+      {
+        "region": "Тронхейм (trøndersk)",
+        "phrase": "Æ veit itj ka vi ska gjør i dag.",
+        "note": "Характерное «æ» и «itj», сокращённые окончания."
+      },
+      {
+        "region": "Северная Норвегия (nordnorsk)",
+        "phrase": "Æ veit ikkje ka vi ska gjøre i dag.",
+        "note": "Мелодичная интонация и формы «æ / ka / ikkje»."
+      }
+    ],
+    "silent_letters": [
+      {
+        "letters": "Немое «d»",
+        "words": "god, brød, tid, land, rød",
+        "note": "Конечная d после гласной или в -nd / -ld часто не произносится."
+      },
+      {
+        "letters": "Немое «g»",
+        "words": "og, viktig, daglig, veldig, gjøre",
+        "note": "В окончаниях -ig и в слове og буква g глотается."
+      },
+      {
+        "letters": "Немое «h»",
+        "words": "hvem, hva, hvor, hvorfor, hjelpe",
+        "note": "Перед v и j буква h всегда немая."
+      },
+      {
+        "letters": "Немое «t»",
+        "words": "huset, landet, språket, det",
+        "note": "Конечная t в определённой форме среднего рода (-et) не читается."
+      }
+    ]
+  },
+  "life_in_norway": {
+    "dialogs": [
+      {
+        "title": "Звонок врачу (Fastlege)",
+        "steps": [
+          {
+            "speaker": "Врач / Регистратура",
+            "line": "God dag, legesenteret! Hva kan jeg hjelpe deg med?"
+          },
+          {
+            "speaker": "Вы (выберите фразу)",
+            "options": [
+              "Hei, jeg vil gjerne bestille en legetime.",
+              "Hei, jeg trenger en kaffe."
+            ],
+            "best": "Hei, jeg vil gjerne bestille en legetime."
+          }
+        ]
+      },
+      {
+        "title": "Собеседование на работу",
+        "steps": [
+          {
+            "speaker": "Работодатель",
+            "line": "Kan du fortelle litt om erfaringen din?"
+          },
+          {
+            "speaker": "Вы (выберите фразу)",
+            "options": [
+              "Jeg har god erfaring med å løse oppgaver og samarbeide i team.",
+              "Jeg vet ikke hva erfaring betyr."
+            ],
+            "best": "Jeg har god erfaring med å løse oppgaver og samarbeide i team."
+          }
+        ]
+      },
+      {
+        "title": "Касса в магазине",
+        "steps": [
+          {
+            "speaker": "Кассир",
+            "line": "Vil du ha pose eller kvittering?"
+          },
+          {
+            "speaker": "Вы (выберите фразу)",
+            "options": [
+              "Nei takk, jeg har egen pose. Kan jeg få kvittering?",
+              "Jeg bor i et stort hus."
+            ],
+            "best": "Nei takk, jeg har egen pose. Kan jeg få kvittering?"
+          }
+        ]
+      }
+    ],
+    "templates": [
+      {
+        "title": "Søknad (отклик на работу)",
+        "body": "Hei!\n\nJeg viser til annonsen for stillingen som [Должность] og ønsker å søke.\nJeg har erfaring med [Навык], er strukturert og lærer raskt.\nTa gjerne kontakt for en samtale.\n\nMed vennlig hilsen,\n[Ваше имя]"
+      },
+      {
+        "title": "Отмена договора / подписки (Oppsigelse)",
+        "body": "Hei,\n\nJeg ønsker herved å si opp mitt abonnement fra og med neste periode.\nVennligst send en bekreftelse på e-post.\n\nMed vennlig hilsen,\n[Ваше имя]"
+      },
+      {
+        "title": "Сообщение учителю (отсутствие на курсе)",
+        "body": "Hei!\n\nJeg kan dessverre ikke komme på kurset i dag fordi jeg er syk.\nJeg ser på oppgavene hjemme.\n\nHilsen,\n[Ваше имя]"
+      }
+    ],
+    "cultural_terms": [
+      {
+        "term": "dugnad",
+        "desc": "Совместная бесплатная работа соседей или родителей на благо двора/школы/клуба."
+      },
+      {
+        "term": "fredagstaco",
+        "desc": "Культовая норвежская традиция есть тако всей семьёй по пятницам."
+      },
+      {
+        "term": "utepils",
+        "desc": "Первое пиво/напиток на летней террасе под весенним солнцем."
+      },
+      {
+        "term": "egenmelding",
+        "desc": "Официальное уведомление работодателя о болезни на 1–3 дня без справки от врача."
+      },
+      {
+        "term": "sykemelding",
+        "desc": "Электронный больничный лист от врача (fastlege) для длительного отсутствия."
+      },
+      {
+        "term": "frikort",
+        "desc": "Карта бесплатной медицины после достижения годового лимита личных оплат."
+      },
+      {
+        "term": "depositumskonto",
+        "desc": "Специальный защищённый банковский счёт для залога при аренде жилья (никогда не переводите на личный счёт!)."
+      }
+    ]
+  },
+  "traps": [
+    {
+      "pair": "da vs når",
+      "desc": "«da» — ОДИН раз в прошлом (Da jeg kom hjem). «når» — регулярно или в будущем (Når jeg kommer hjem)."
+    },
+    {
+      "pair": "synes / tror / mener",
+      "desc": "synes = личное впечатление; tror = догадка; mener = убеждение/позиция."
+    },
+    {
+      "pair": "kjenne vs vite",
+      "desc": "kjenne = знать человека/город/чувствовать; vite = знать факт/информацию."
+    },
+    {
+      "pair": "det vs den",
+      "desc": "det = средний род и формальное подлежащее (Det regner); den = мужской/женский род (Den er fin)."
+    },
+    {
+      "pair": "bo vs leve",
+      "desc": "bo = жить по адресу/в городе; leve = быть живым / вести образ жизни."
+    },
+    {
+      "pair": "si vs snakke",
+      "desc": "si = сказать конкретную фразу (hun sier at...); snakke = разговаривать / говорить на языке."
+    }
+  ],
+  "advanced_drills": {
+    "spot_error": [
+      {
+        "wrong": "I går jeg gikk på jobb.",
+        "bad_part": "jeg gikk",
+        "fix": "gikk jeg",
+        "explain": "Правило V2: после «I går» глагол должен идти перед подлежащим."
+      },
+      {
+        "wrong": "Jeg blir hjemme fordi jeg kan ikke komme.",
+        "bad_part": "kan ikke",
+        "fix": "ikke kan",
+        "explain": "В придаточном предложении (fordi) отрицание ikke прыгает ПЕРЕД глаголом."
+      },
+      {
+        "wrong": "Det er et viktigt møte i dag.",
+        "bad_part": "viktigt",
+        "fix": "viktig",
+        "explain": "Прилагательные на -ig не получают -t в среднем роде."
+      },
+      {
+        "wrong": "Hun sier at hun kommer ikke i morgen.",
+        "bad_part": "kommer ikke",
+        "fix": "ikke kommer",
+        "explain": "В придаточном (at) «ikke» стоит ПЕРЕД глаголом."
+      },
+      {
+        "wrong": "Nå vi spiser middag sammen.",
+        "bad_part": "vi spiser",
+        "fix": "spiser vi",
+        "explain": "Правило V2: после «Nå» глагол на 2-м месте."
+      },
+      {
+        "wrong": "Det er den stor bilen min.",
+        "bad_part": "stor bilen",
+        "fix": "store bilen",
+        "explain": "Двойная определённость: прилагательное получает окончание -e."
+      },
+      {
+        "wrong": "Jeg har gått på kino i går.",
+        "bad_part": "har gått",
+        "fix": "gikk",
+        "explain": "С маркером завершённого прошлого «i går» нужен Preteritum (gikk)."
+      },
+      {
+        "wrong": "Hun vasker hennes egen bil.",
+        "bad_part": "hennes",
+        "fix": "sin",
+        "explain": "Если предмет принадлежит подлежащему (hun), используется возвратное «sin»."
+      },
+      {
+        "wrong": "Kanskje jeg skal reise i sommer.",
+        "bad_part": "jeg skal",
+        "fix": "skal jeg",
+        "explain": "«Kanskje» в начале предложения вызывает инверсию (V2)."
+      },
+      {
+        "wrong": "Han liker ikke å spiser fisk.",
+        "bad_part": "spiser",
+        "fix": "spise",
+        "explain": "После частицы «å» нужен инфинитив (spise)."
+      }
+    ],
+    "transform": [
+      {
+        "base": "Han kommer ikke i dag.",
+        "prefix": "Hun sier at ",
+        "answer": "han ikke kommer i dag",
+        "explain": "При переходе в придаточное (at) отрицание ikke встаёт перед глаголом kommer."
+      },
+      {
+        "base": "Jeg drikker aldri kaffe.",
+        "prefix": "Han vet at ",
+        "answer": "jeg aldri drikker kaffe",
+        "explain": "Наречие aldri также переходит перед глаголом drikker в придаточном."
+      },
+      {
+        "base": "Jeg kan ikke komme i dag.",
+        "prefix": "Han vet at ",
+        "answer": "jeg ikke kan komme i dag",
+        "explain": "В придаточном «ikke» переносится перед модальным глаголом."
+      },
+      {
+        "base": "Vi må alltid hjelpe hverandre.",
+        "prefix": "Læreren sier at ",
+        "answer": "vi alltid må hjelpe hverandre",
+        "explain": "Наречие «alltid» в придаточном стоит перед глаголом."
+      },
+      {
+        "base": "Det regner ikke nå.",
+        "prefix": "Jeg går ut hvis ",
+        "answer": "det ikke regner nå",
+        "explain": "После «hvis» действует порядок слов придаточного (ikke перед глаголом)."
+      },
+      {
+        "base": "Hun vil aldri flytte til Oslo.",
+        "prefix": "Han tror at ",
+        "answer": "hun aldri vil flytte til Oslo",
+        "explain": "Наречие «aldri» ставится перед глаголом в leddsetning."
+      },
+      {
+        "base": "De jobber ofte på søndager.",
+        "prefix": "Jeg vet at ",
+        "answer": "de ofte jobber på søndager",
+        "explain": "После «at» наречие «ofte» идёт перед глаголом."
+      },
+      {
+        "base": "Han liker ikke kaffe.",
+        "prefix": "Vi kjøper te fordi ",
+        "answer": "han ikke liker kaffe",
+        "explain": "В придаточном с «fordi» слово «ikke» стоит перед глаголом."
+      }
+    ],
+    "dictation": [
+      {
+        "say": "klokka halv åtte",
+        "answer": "klokka halv åtte",
+        "hint": "Время: половина восьмого"
+      },
+      {
+        "say": "for to år siden",
+        "answer": "for to år siden",
+        "hint": "Два года назад"
+      },
+      {
+        "say": "jeg har ikke tid i dag",
+        "answer": "jeg har ikke tid i dag",
+        "hint": "У меня сегодня нет времени"
+      },
+      {
+        "say": "klokka kvart over sju",
+        "answer": "klokka kvart over sju",
+        "hint": "Время: 07:15"
+      },
+      {
+        "say": "klokka halv ni om kvelden",
+        "answer": "klokka halv ni om kvelden",
+        "hint": "Время: 20:30"
+      },
+      {
+        "say": "det koster tolv hundre og femti kroner",
+        "answer": "det koster tolv hundre og femti kroner",
+        "hint": "Цена: 1 250 kr"
+      },
+      {
+        "say": "møtet er den tjuefjerde mai",
+        "answer": "møtet er den tjuefjerde mai",
+        "hint": "Дата: 24. mai"
+      },
+      {
+        "say": "bussen går ti på åtte",
+        "answer": "bussen går ti på åtte",
+        "hint": "Время: 07:50"
+      },
+      {
+        "say": "jeg betaler tre hundre og nitti kroner",
+        "answer": "jeg betaler tre hundre og nitti kroner",
+        "hint": "Цена: 390 kr"
+      },
+      {
+        "say": "vi reiser den første juni",
+        "answer": "vi reiser den første juni",
+        "hint": "Дата: 1. juni"
+      }
+    ],
+    "cloze": {
+      "prompt": "Заполните пропуски предлогами (i / på / til / for):",
+      "text": "Jeg bor ___ Vadsø og jobber ___ skolen. Jeg kom ___ Norge ___ to år siden.",
+      "answers": [
+        "i",
+        "på",
+        "til",
+        "for"
+      ],
+      "explain": "i Vadsø (город), på skolen (институт), til Norge (направление), for to år siden (два года назад)."
+    },
+    "cloze_extra": [
+      {
+        "text": "Jeg bor ___ Bergen, men jobber ___ et sykehus.",
+        "answers": [
+          "i",
+          "på"
+        ],
+        "hint": "город / учреждение",
+        "explain": "С городами — i, с учреждениями вроде sykehus/skole — på."
+      },
+      {
+        "text": "Vi skal reise ___ Oslo ___ fredag.",
+        "answers": [
+          "til",
+          "på"
+        ],
+        "hint": "направление / день недели",
+        "explain": "Направление — til, дни недели — på."
+      },
+      {
+        "text": "Jeg har time ___ legen ___ to uker.",
+        "answers": [
+          "hos",
+          "om"
+        ],
+        "hint": "у человека / через (в будущем)",
+        "explain": "«у врача» — hos legen; «через 2 недели» — om to uker."
+      },
+      {
+        "text": "Hun kom ___ Norge ___ tre år siden.",
+        "answers": [
+          "til",
+          "for"
+        ],
+        "hint": "в страну / ... назад",
+        "explain": "«приехала в Норвегию» — til; «3 года назад» — for tre år siden."
+      }
+    ],
+    "question_drills": [
+      {
+        "mode": "вопрос",
+        "source": "Du snakker norsk.",
+        "answer": "snakker du norsk",
+        "explain": "В общем вопросе глагол выходит на 1-е место."
+      },
+      {
+        "mode": "отрицание",
+        "source": "Du snakker norsk.",
+        "answer": "du snakker ikke norsk",
+        "explain": "В главном предложении «ikke» ставится сразу после глагола."
+      },
+      {
+        "mode": "вопрос",
+        "source": "Han jobber i Oslo.",
+        "answer": "jobber han i oslo",
+        "explain": "Глагол «jobber» идёт перед подлежащим «han»."
+      },
+      {
+        "mode": "отрицание",
+        "source": "Vi kan komme i morgen.",
+        "answer": "vi kan ikke komme i morgen",
+        "explain": "«ikke» стоит после модального глагола «kan»."
+      },
+      {
+        "mode": "вопрос",
+        "source": "Hun har kjøpt ny bil.",
+        "answer": "har hun kjøpt ny bil",
+        "explain": "В Perfektum на 1-е место выходит вспомогательный глагол «har»."
+      },
+      {
+        "mode": "отрицание",
+        "source": "Jeg liker kald kaffe.",
+        "answer": "jeg liker ikke kald kaffe",
+        "explain": "«ikke» идёт после глагола «liker»."
+      }
+    ]
+  },
+  "branch_dialogs": [
+    {
+      "title": "📞 Звонок в fastlege (врач)",
+      "start": 0,
+      "nodes": [
+        {
+          "who": "Медсестра",
+          "line": "God dag, legekontoret. Hva kan jeg hjelpe deg med?",
+          "choices": [
+            {
+              "text": "Hei, jeg har feber og vil bestille en time.",
+              "next": 1,
+              "good": true
+            },
+            {
+              "text": "Hei, jeg vil kjøpe et brød.",
+              "next": 2,
+              "good": false
+            }
+          ]
+        },
+        {
+          "who": "Медсестра",
+          "line": "Skjønner. Passer det i morgen klokka halv ti?",
+          "choices": [
+            {
+              "text": "Ja, det passer veldig bra. Takk!",
+              "next": 3,
+              "good": true
+            },
+            {
+              "text": "Nei, jeg vet ikke hvem du er.",
+              "next": 2,
+              "good": false
+            }
+          ]
+        },
+        {
+          "who": "Медсестра",
+          "line": "Beklager, jeg tror du har ringt feil nummer. Prøv igjen!",
+          "choices": []
+        },
+        {
+          "who": "Медсестра",
+          "line": "Flott, da er timen registrert. God bedring!",
+          "choices": []
+        }
+      ]
+    },
+    {
+      "title": "🏠 Просмотр квартиры (leie)",
+      "start": 0,
+      "nodes": [
+        {
+          "who": "Арендодатель",
+          "line": "Velkommen inn! Hva synes du om leiligheten?",
+          "choices": [
+            {
+              "text": "Den er lys og fin! Er strøm inkludert i leien?",
+              "next": 1,
+              "good": true
+            },
+            {
+              "text": "Jeg liker ikke å lese bøker.",
+              "next": 2,
+              "good": false
+            }
+          ]
+        },
+        {
+          "who": "Арендодатель",
+          "line": "Internett er inkludert, men strøm betales separat. Depositum er på egen depositumskonto.",
+          "choices": [
+            {
+              "text": "Veldig bra, det høres trygt ut. Når kan jeg flytte inn?",
+              "next": 3,
+              "good": true
+            },
+            {
+              "text": "Kan jeg betale kontant uten kontrakt?",
+              "next": 2,
+              "good": false
+            }
+          ]
+        },
+        {
+          "who": "Арендодатель",
+          "line": "Hmm, da tror jeg ikke denne leiligheten passer så godt.",
+          "choices": []
+        },
+        {
+          "who": "Арендодатель",
+          "line": "Fra første neste måned! Jeg sender kontrakten på e-post.",
+          "choices": []
+        }
+      ]
+    },
+    {
+      "title": "🛒 Возврат товара в магазине",
+      "start": 0,
+      "nodes": [
+        {
+          "who": "Продавец",
+          "line": "Hei! Kan jeg hjelpe deg med noe?",
+          "choices": [
+            {
+              "text": "Hei, jeg vil gjerne bytte denne jakken til størrelse L.",
+              "next": 1,
+              "good": true
+            },
+            {
+              "text": "Hva koster bussen til Bergen?",
+              "next": 2,
+              "good": false
+            }
+          ]
+        },
+        {
+          "who": "Продавец",
+          "line": "Selvfølgelig! Har du kvitteringen?",
+          "choices": [
+            {
+              "text": "Ja, her er kvitteringen.",
+              "next": 3,
+              "good": true
+            },
+            {
+              "text": "Nei, jeg kastet den i går.",
+              "next": 2,
+              "good": false
+            }
+          ]
+        },
+        {
+          "who": "Продавец",
+          "line": "Beklager, uten kvittering eller i feil butikk kan jeg dessverre ikke hjelpe.",
+          "choices": []
+        },
+        {
+          "who": "Продавец",
+          "line": "Supert! Her har du størrelse L. Ha en fin dag!",
+          "choices": []
+        }
+      ]
+    }
+  ]
+}
