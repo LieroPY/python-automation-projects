@@ -1,6 +1,6 @@
 # Python Automation, AI Workflows & Data Processing Projects
 
-Four modular Python projects covering FastAPI web dashboards, deterministic AI pricing guardrails, PDF invoice extraction, web scraping, and automated Excel/CSV/JSON reporting.
+Five modular Python projects covering Telegram bots (`aiogram 3`), FastAPI web dashboards, deterministic AI pricing guardrails, PDF invoice extraction, web scraping, automated creative generation, and Excel/CSV/JSON reporting.
 
 ## Projects
 
@@ -33,6 +33,13 @@ Automated document processing pipeline using `pypdf`, FastAPI, and `openpyxl` to
 .venv\Scripts\python.exe -m invoice_pdf_extractor.generate_sample_invoices
 .venv\Scripts\python.exe -m invoice_pdf_extractor.extractor
 .venv\Scripts\uvicorn.exe invoice_pdf_extractor.app:app --reload
+```
+
+### 5. Telegram Creative Order Bot & Auto-Fulfillment (`creomedia_bot/`)
+Full-featured Telegram bot built with `aiogram 3`, SQLite, and `Pillow` for accepting advertising creative orders without paid no-code builders. Includes a multi-step FSM wizard (7 verticals, 4 formats, pricing, reference attachments, Back/Skip/Cancel navigation), internal balance & multi-network crypto payment verification (USDT TRC-20, TON, EVM/BEP-20, BTC), manager `/orders` dashboard with 1-click approve/reject controls, optional Make.com webhook integration, and automatic post-payment creative resizing and banner rendering (with optional OpenAI background generation).
+
+```powershell
+.venv\Scripts\python.exe creomedia_bot\bot.py
 ```
 
 ## Setup & Tests

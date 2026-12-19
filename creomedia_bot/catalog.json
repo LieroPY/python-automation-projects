@@ -1,0 +1,27 @@
+{
+  "currency": "USD",
+  "currency_symbol": "$",
+  "verticals": [
+    {"id": "casino", "label": "Онлайн-казино"},
+    {"id": "health", "label": "Здоровье"},
+    {"id": "dating", "label": "Знакомства"},
+    {"id": "giveaway", "label": "Розыгрыши"},
+    {"id": "betting", "label": "Ставки на спорт"},
+    {"id": "crypto", "label": "Криптовалюта"},
+    {"id": "other", "label": "Другое"}
+  ],
+  "formats": [
+    {"id": "image", "label": "Картинка/Баннер", "price": 5.0},
+    {"id": "resize", "label": "Ресайз картинки", "price": 10.0},
+    {"id": "video", "label": "Видеокреатив", "price": 30.0},
+    {"id": "animated", "label": "Анимированный баннер", "price": 10.0}
+  ],
+  "vertical_price_overrides": {
+    "casino": {
+      "image": 5.0,
+      "resize": 10.0,
+      "video": 30.0,
+      "animated": 10.0
+    }
+  }
+}
